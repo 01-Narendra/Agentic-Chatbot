@@ -16,8 +16,10 @@ def load_agentic_app():
     if not user_input:
         st.error("Failed to load user input.")
         return
-    
-    user_message = st.chat_input("Enter your message here...")
+    if st.session_state.isFetchedButonClicked:
+        user_message = st.session_state.time_frame
+    else:
+        user_message = st.chat_input("Enter your message here...")
 
     if user_message:
         print(f"User message received: {user_message}")

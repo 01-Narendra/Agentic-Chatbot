@@ -1,0 +1,29 @@
+# Daily AI News Summary 
+
+### 16-05-2026
+
+- GitLab Announces Major Restructuring and Workforce Reductions Amid AI Pivot [https://www.latestly.com/quickly/technology/gitlab-announces-major-restructuring-and-workforce-reductions-amid-ai-pivot-7428246.html](https://www.latestly.com/quickly/technology/gitlab-announces-major-restructuring-and-workforce-reductions-amid-ai-pivot-7428246.html)
+- Trump: Xi ‘Surprised’ by America’s AI Advances, US ‘Substantially Ahead’ of China [https://nypost.com/2026/05/15/us-news/trump-xi-surprised-by-americas-ai-advances-us-substantially-ahead-of-china/](https://nypost.com/2026/05/15/us-news/trump-xi-surprised-by-americas-ai-advances-us-substantially-ahead-of-china/)
+- The Vatican is Preparing to Release Pope Leo XIV’s First Encyclical on Artificial Intelligence [https://www.bozemandailychronicle.com/ap_news/business/the-vatican-has-said-a-lot-about-artificial-intelligence-a-primer-ahead-of-the-popes/article_d96d0804-d80b-5e1d-918b-1cc2028f00c7.html](https://www.bozemandailychronicle.com/ap_news/business/the-vatican-has-said-a-lot-about-artificial-intelligence-a-primer-ahead-of-the-popes/article_d96d0804-d80b-5e1d-918b-1cc2028f00c7.html)
+- Malaysia OKs Korean AI for Sepsis Prediction and More AI Briefs [https://www.mobihealthnews.com/news/asia/malaysia-oks-korean-ai-sepsis-prediction-and-more-ai-briefs](https://www.mobihealthnews.com/news/asia/malaysia-oks-korean-ai-sepsis-prediction-and-more-ai-briefs)
+- Google Has Been Quietly Gaining AI Customers, Even Before Big Releases Next Week [https://www.businessinsider.com/google-gemini-flash-model-quietly-winning-ai-customers-2026-5](https://www.businessinsider.com/google-gemini-flash-model-quietly-winning-ai-customers-2026-5)
+- MTestHub Announces Strategic UAE Partnership Initiative to Support AI-Driven Workforce Building & Transformation [https://www.zawya.com/en/press-release/companies-news/mtesthub-announces-strategic-uae-partnership-initiative-to-support-ai-driven-workforce-building-and-transformation-u9wacsrg](https://www.zawya.com/en/press-release/companies-news/mtesthub-announces-strategic-uae-partnership-initiative-to-support-ai-driven-workforce-building-and-transformation-u9wacsrg)
+- Trump Touted Palantir on Truth Social After Buying the Company's Stock, Records Show [https://www.cnbc.com/amp/2026/05/15/trump-palantir-stock-truth-social.html](https://www.cnbc.com/amp/2026/05/15/trump-palantir-stock-truth-social.html)
+- Nvidia Stock Dropped 4% After Trump-Xi Meeting Skips Key Chip Issues [https://seekingalpha.com/news/4593812-ai-chip-stocks-tumble-as-trump-xi-meeting-skip-key-chip-issues](https://seekingalpha.com/news/4593812-ai-chip-stocks-tumble-as-trump-xi-meeting-skip-key-chip-issues)
+- AI Is Not Replacing Workers on a Large Scale So Far, Says Bank of Canada [https://www.kitco.com/news/off-the-wire/2026-05-15/ai-not-replacing-workers-large-scale-so-far-says-bank-canada](https://www.kitco.com/news/off-the-wire/2026-05-15/ai-not-replacing-workers-large-scale-so-far-says-bank-canada)
+- Law Firm’s Guide to Avoiding AI Adoption Mistakes [https://www.law360.com/criminalpractice/articles/2476093/3-ai-adoption-mistakes-gcs-should-avoid](https://www.law360.com/criminalpractice/articles/2476093/3-ai-adoption-mistakes-gcs-should-avoid)
+
+### 15-05-2026
+
+- AI & Tech Brief: AI “Integrators” Hit the Hill [https://www.washingtonpost.com/wp-intelligence/ai-tech-brief/2026/05/15/ai-tech-brief-ai-integrators-hit-hill/](https://www.washingtonpost.com/wp-intelligence/ai-tech-brief/2026/05/15/ai-tech-brief-ai-integrators-hit-hill/)
+- Trump Says China Has Chosen Not to Buy Nvidia’s H200 Chips [https://www.washingtonpost.com/wp-intelligence/ai-tech-brief/2026/05/15/ai-tech-brief-ai-integrators-hit-hill/](https://www.washingtonpost.com/wp-intelligence/ai-tech-brief/2026/05/15/ai-tech-brief-ai-integrators-hit-hill/)
+- AI Is Turning Customer Feedback Into a Product Advantage [https://www.newsweek.com/ai-impact-ai-road-map-customer-success-product-intelligence-11956048](https://www.newsweek.com/ai-impact-ai-road-map-customer-success-product-intelligence-11956048)
+- What Fronter AI Models Like Mythos and GPT-Cyber Mean for Modern Cybersecurity [https://www.infosecurity-magazine.com/news-features/what-mythos-gptcybe-ai-mean-for/](https://www.infosecurity-magazine.com/news-features/what-mythos-gptcybe-ai-mean-for/)
+- Despite Donald Trump and Jensen Huang Flying Out to the Country, China Has Not Yet Approved the Sale of Nvidia AI Chips [https://www.pcgamer.com/software/ai/despite-donald-trump-and-jensen-huang-flying-out-to-the-country-china-has-not-yet-approved-the-sale-of-nvidia-ai-chips/](https://www.pcgamer.com/software/ai/despite-donald-trump-and-jensen-huang-flying-out-to-the-country-china-has-not-yet-approved-the-sale-of-nvidia-ai-chips/)
+- AI Rally Masks Growing Cracks Beneath Markets [https://www.cnbc.com/video/2026/05/15/morning-call-sheet-ai-rally-masks-growing-cracks-beneath-markets.html](https://www.cnbc.com/video/2026/05/15/morning-call-sheet-ai-rally-masks-growing-cracks-beneath-markets.html)
+- How Investors Can Trade the AI Race to Go Public [https://www.cnbc.com/video/2026/05/15/how-investors-can-trade-the-ai-race-to-go-public.html](https://www.cnbc.com/video/2026/05/15/how-investors-can-trade-the-ai-race-to-go-public.html)
+- Chris Hayes Frames Emotional Survival During AI Boom [https://letsdatascience.com/news/chris-hayes-frames-emotional-survival-during-ai-boom-cb2a9858](https://letsdatascience.com/news/chris-hayes-frames-emotional-survival-during-ai-boom-cb2a9858)
+
+### 13-05-2026
+
+- AI Is Not Replacing Workers on a Large Scale So Far, Says Bank of Canada [https://www.kitco.com/news/off-the-wire/2026-05-15/ai-not-replacing-workers-large-scale-so-far-says-bank-canada](https://www.kitco.com/news/off-the-wire/2026-05-15/ai-not-replacing-workers-large-scale-so-far-says-bank-canada)

@@ -11,6 +11,8 @@ class LoadUI:
     def load_ui(self):
         st.set_page_config(page_title=self.config.get_page_title(), layout="wide")
         st.header(self.config.get_page_title())
+        st.session_state.isFetchedButonClicked = False
+        st.session_state.time_frame = ''
 
         with st.sidebar:
             # Get config options
@@ -32,10 +34,23 @@ class LoadUI:
             # use case selection
             self.user_controls['selected_usecase'] = st.selectbox("Select use case", usecase_options)
 
-            if self.user_controls['selected_usecase'] == "Chatbot with Web":
+            if self.user_controls['selected_usecase'] == "Chatbot with Web" or self.user_controls['selected_usecase'] == "AI News":
                 os.environ["TAVILY_API_KEY"] = self.user_controls["TAVILY_API_KEY"] = st.session_state["TAVILY_API_KEY"] = st.text_input("TAVILY API KEY", type="password")
 
                 if not self.user_controls["TAVILY_API_KEY"]:
                     st.warning("Please enter your TAVILY_API_KEY to proceed")
+
+            if self.user_controls['selected_usecase'] == "AI News":
+                st.subheader("📰 AI News Explorer")
+                with st.sidebar:
+                    time_frame = st.selectbox(
+                        "🕰️ Select time frame",
+                        ["Daily", "Weekly", "Monthly"],
+                        index = 0
+                    )
+
+                if st.button("🔍 Fetch Latest AI News", use_container_width=True):
+                    st.session_state.isFetchedButonClicked = True
+                    st.session_state.time_frame = time_frame
 
         return self.user_controls

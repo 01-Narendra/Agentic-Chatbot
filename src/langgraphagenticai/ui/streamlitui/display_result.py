@@ -55,3 +55,19 @@ class DisplayResult:
             except Exception as e:
                 print(f"Error during streaming: {e}")
                 st.error(f"Error during streaming: {e}")
+
+        elif usecase == "AI News":
+            frequency = self.user_message
+            with st.spinner("Fetching and summarizing news...⌛"):
+                result = graph.invoke({"messages": frequency})
+                try:
+                    # read the generated markdown file and display it
+                    AI_NEWS_SUMMARY_FILE = f"./AINews/{frequency}_summary.md"
+                    with open(AI_NEWS_SUMMARY_FILE, 'r') as file:
+                        summary_content = file.read()
+                        st.markdown(summary_content, unsafe_allow_html=True)
+                except FileNotFoundError:
+                    st.error(f"Summary file not found or news not generated: {AI_NEWS_SUMMARY_FILE}")
+                except Exception as e:
+                    print(f"Error during streaming: {e}")
+                    st.error(f"Error during streaming: {e}")
